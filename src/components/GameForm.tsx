@@ -56,7 +56,7 @@ const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElemen
 const handlePlaytimeChange = (e: React.ChangeEvent<HTMLInputElement>) => {
   const value = e.target.value.replace(',', '.');
   setPlaytime(
-    value === '' ? null : Number(value) * 60
+    value === '' ? null : Math.round(Number(value) * 60)
   );
 };
 
